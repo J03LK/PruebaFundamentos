@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\bin\Debug\net10.0\HotelReservations.exe
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\bin\Debug\net10.0\HotelReservations.deps.json
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\bin\Debug\net10.0\HotelReservations.runtimeconfig.json
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\bin\Debug\net10.0\HotelReservations.dll
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\bin\Debug\net10.0\HotelReservations.pdb
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\obj\Debug\net10.0\HotelReservations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\obj\Debug\net10.0\HotelReservations.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\obj\Debug\net10.0\HotelReservations.AssemblyInfo.cs
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\obj\Debug\net10.0\HotelReservations.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\obj\Debug\net10.0\HotelReservations.dll
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\obj\Debug\net10.0\refint\HotelReservations.dll
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\obj\Debug\net10.0\HotelReservations.pdb
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\obj\Debug\net10.0\HotelReservations.genruntimeconfig.cache
+C:\Users\Dell\Desktop\UISRAEL\NAC\HotelReservations\obj\Debug\net10.0\ref\HotelReservations.dll
